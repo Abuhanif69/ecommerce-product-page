@@ -20,16 +20,10 @@ Users should be able to:
 
 ---
 
-### Screenshot
-
-![Screenshot](./images/screenshot.jpg)
-
----
-
 ### Links
 
-- **Solution URL:** https://www.frontendmentor.io/solutions/ecommerce-product-page
-- **Live Site URL:** https://your-live-site-url.com
+- **Solution URL:**https://www.frontendmentor.io/challenges/ecommerce-product-page-UPsZ9MJp6?tab=submit
+- **Live Site URL:** https://abuhanif69.github.io/ecommerce-product-page/
 
 ---
 

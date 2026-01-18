@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/product.css" />
+  <title>E-commerce Product Page</title>
+</head>
+<body>
+
+<header class="navbar">
+  <div class="nav-left">
+    <button class="menu-open-btn" id="menuOpen">
+      <img src="./images/icon-menu.svg" alt="Open menu">
+    </button>
+
+    <img src="./images/logo.svg" alt="Sneakers logo" class="logo">
+
+    <nav id="navMenu">
+      <button class="menu-close-btn" id="menuClose">
+        <img src="./images/icon-close.svg" alt="Close menu">
+      </button>
+      <ul>
+        <li><a href="#">Collections</a></li>
+        <li><a href="#">Men</a></li>
+        <li><a href="#">Women</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <div class="nav-right">
+    <button class="cart-btn" id="cartBtn">
+      <img src="./images/icon-cart.svg" alt="Cart">
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+    <img src="./images/image-avatar.png" alt="User avatar" class="avatar">
+  </div>
+</header>
+
+<div class="menu-overlay" id="menuOverlay"></div>
+
+<main class="product-container">
+
+  <section class="gallery">
+    <img src="./images/image-product-1.jpg" id="mainImage" class="main-image" alt="Product image">
+
+    <div class="thumbnails">
+      <img src="./images/image-product-1-thumbnail.jpg" class="thumb active">
+      <img src="./images/image-product-2-thumbnail.jpg" class="thumb">
+      <img src="./images/image-product-3-thumbnail.jpg" class="thumb">
+      <img src="./images/image-product-4-thumbnail.jpg" class="thumb">
+    </div>
+  </section>
+
+  <section class="product-info">
+    <span class="company-name">SNEAKER COMPANY</span>
+    <h1>Fall Limited Edition Sneakers</h1>
+
+    <p class="description">
+      These low-profile sneakers are your perfect casual wear companion.
+      Featuring a durable rubber outer sole, they'll withstand everything the weather can offer.
+    </p>
+
+    <div class="price-container">
+      <div class="current-price">
+        <span class="price">$125.00</span>
+        <span class="discount">50%</span>
+      </div>
+      <span class="old-price">$250.00</span>
+    </div>
+
+    <div class="controls">
+      <div class="quantity">
+        <button id="minus">-</button>
+        <span id="quantity">0</span>
+        <button id="plus">+</button>
+      </div>
+
+      <button class="add-to-cart" id="addToCart">
+        <img src="./images/icon-cart-white.svg" alt="">
+        Add to cart
+      </button>
+    </div>
+  </section>
+
+</main>
+
+<!-- Cart -->
+<div class="cart-modal" id="cartModal">
+  <h3>Cart</h3>
+  <div class="cart-content" id="cartContent">
+    <p class="empty">Your cart is empty.</p>
+  </div>
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-overlay"></div>
+  <div class="lightbox-content">
+    <button class="lightbox-close" id="lightboxClose">
+      <img src="./images/icon-close.svg" alt="">
+    </button>
+
+    <div class="lightbox-image-wrapper">
+      <button class="prev" id="prev">
+        <img src="./images/icon-previous.svg" alt="">
+      </button>
+
+      <img src="./images/image-product-1.jpg" id="lightboxImage" alt="">
+
+      <button class="next" id="next">
+        <img src="./images/icon-next.svg" alt="">
+      </button>
+    </div>
+  </div>
+</div>
+
+<script src="script/product.js"></script>
+</body>
+</html>
